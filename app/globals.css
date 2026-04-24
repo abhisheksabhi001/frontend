@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap');
+
+:root {
+    --font-outfit: 'Outfit', sans-serif;
+    --font-playfair: 'Playfair Display', serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0f0a1e;
+    color: #f1f0f7;
+    font-family: 'Outfit', sans-serif;
+    overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f0a1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7c3aed;
+    border-radius: 99px;
+}
+
+@layer components {
+    .glass {
+        @apply bg-white/5 backdrop-blur-xl border border-white/10;
+    }
+
+    .glass-card {
+        @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl;
+    }
+
+    .btn-primary {
+        @apply bg-gradient-to-r from-violet-600 to-purple-700 text-white font-semibold px-6 py-2.5 rounded-full transition-all duration-300 hover:opacity-90 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-purple-500/30;
+    }
+
+    .btn-outline {
+        @apply border border-violet-400/40 text-violet-300 font-semibold px-6 py-2.5 rounded-full transition-all duration-300 hover:bg-violet-500/20 hover:border-violet-400 hover:text-white;
+    }
+
+    .section-tag {
+        @apply inline-block bg-violet-500/20 border border-violet-400/30 text-violet-300 px-4 py-1 rounded-full text-xs font-semibold tracking-widest uppercase mb-3;
+    }
+
+    .section-title {
+        @apply font-display text-3xl md:text-4xl font-bold text-white mb-3 tracking-tight;
+    }
+
+    .input {
+        @apply w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/40 outline-none focus:border-violet-400 focus:ring-2 focus:ring-violet-500/20 transition-all duration-300;
+    }
+}
+
+/* Safety badge colours */
+.badge-safe {
+    @apply bg-emerald-500/20 text-emerald-300 border-emerald-500/30;
+}
+
+.badge-moderate {
+    @apply bg-amber-500/20 text-amber-300 border-amber-500/30;
+}
+
+.badge-risky {
+    @apply bg-red-500/20 text-red-300 border-red-500/30;
+}
+
+/* Category colours */
+.cat-temple {
+    @apply bg-orange-500/20 text-orange-300;
+}
+
+.cat-waterfall {
+    @apply bg-blue-500/20 text-blue-300;
+}
+
+.cat-trekking {
+    @apply bg-green-500/20 text-green-300;
+}
+
+.cat-tourist {
+    @apply bg-violet-500/20 text-violet-300;
+}
+
+.cat-historical {
+    @apply bg-amber-500/20 text-amber-300;
+}
+
+.cat-nature {
+    @apply bg-teal-500/20 text-teal-300;
+}
+
+.cat-wildlife {
+    @apply bg-rose-500/20 text-rose-300;
+}
+
+.cat-family {
+    @apply bg-pink-500/20 text-pink-300;
+}
+
+.cat-beach {
+    @apply bg-cyan-500/20 text-cyan-300;
+}
